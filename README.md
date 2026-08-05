@@ -102,11 +102,6 @@ Full Stack Developer specializing in the **.NET ecosystem**, with solid expertis
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=lorenzoMalutta&show_icons=true&theme=react&hide_border=true&bg_color=05060a&title_color=8a6bff&icon_color=00e0d1" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lorenzoMalutta&layout=compact&theme=react&hide_border=true&bg_color=05060a&title_color=8a6bff" alt="Top languages"/>
-</p>
-
-<p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=lorenzoMalutta&theme=react&hide_border=true&background=05060a&ring=8a6bff&fire=00e0d1&currStreakLabel=8a6bff" alt="GitHub streak"/>
 </p>
 
